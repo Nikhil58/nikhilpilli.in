@@ -1,0 +1,21 @@
+# Netlify response headers
+/site.webmanifest
+  Content-Type: application/manifest+json
+
+# Third-party libraries never change at these paths
+/assets/vendor/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Images, video and fonts: cache for a week, then re-check
+/assets/img/*
+  Cache-Control: public, max-age=604800
+/assets/video/*
+  Cache-Control: public, max-age=604800
+
+# Page, styles and scripts: always re-check so updates show up straight away
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+/assets/css/*
+  Cache-Control: public, max-age=0, must-revalidate
+/assets/js/*
+  Cache-Control: public, max-age=0, must-revalidate

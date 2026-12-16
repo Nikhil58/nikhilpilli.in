@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <style>
+    .bar { fill: #0a0a0a; }
+    .diag { fill: #e87a00; }
+    @media (prefers-color-scheme: dark) { .bar { fill: #ffffff; } }
+  </style>
+  <path class="bar" d="M12 10h20v80H12zM72 10h18v80H72z"/>
+  <path class="diag" d="M37 10h15l17 80H54z"/>
+</svg>

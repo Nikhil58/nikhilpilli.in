@@ -1,0 +1,6 @@
+# nikhilpilli.in
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://nikhilpilli.in/sitemap.xml
